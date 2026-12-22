@@ -1,0 +1,6 @@
+﻿planmpc.simulate\_state
+=======================
+
+.. currentmodule:: planmpc
+
+.. autofunction:: simulate_state

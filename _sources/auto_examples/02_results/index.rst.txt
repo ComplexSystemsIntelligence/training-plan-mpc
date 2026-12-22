@@ -1,0 +1,102 @@
+
+
+.. _sphx_glr_auto_examples_02_results:
+
+The results of the article
+--------------------------
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Paired differences in tracking error and in total executed load, one dot per simulated season.">
+
+.. only:: html
+
+  .. image:: /auto_examples/02_results/images/thumb/sphx_glr_plot_05_benefit_and_cost_thumb.png
+    :alt:
+
+  :doc:`/auto_examples/02_results/plot_05_benefit_and_cost`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Benefit and price of daily feedback</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="The season whose paired difference is closest to the median of the combined scenario.">
+
+.. only:: html
+
+  .. image:: /auto_examples/02_results/images/thumb/sphx_glr_plot_06_typical_season_thumb.png
+    :alt:
+
+  :doc:`/auto_examples/02_results/plot_06_typical_season`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">A typical season</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Tracking error for all pairs of prediction and control horizon.">
+
+.. only:: html
+
+  .. image:: /auto_examples/02_results/images/thumb/sphx_glr_plot_07_horizons_thumb.png
+    :alt:
+
+  :doc:`/auto_examples/02_results/plot_07_horizons`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">How far ahead to look</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Trade-offs set by the smoothness and the load weight.">
+
+.. only:: html
+
+  .. image:: /auto_examples/02_results/images/thumb/sphx_glr_plot_08_preferences_thumb.png
+    :alt:
+
+  :doc:`/auto_examples/02_results/plot_08_preferences`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Coaching preferences</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /auto_examples/02_results/plot_05_benefit_and_cost
+   /auto_examples/02_results/plot_06_typical_season
+   /auto_examples/02_results/plot_07_horizons
+   /auto_examples/02_results/plot_08_preferences
+

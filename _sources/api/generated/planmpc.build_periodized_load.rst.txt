@@ -1,0 +1,6 @@
+﻿planmpc.build\_periodized\_load
+===============================
+
+.. currentmodule:: planmpc
+
+.. autofunction:: build_periodized_load

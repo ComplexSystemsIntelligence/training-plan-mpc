@@ -1,0 +1,6 @@
+﻿planmpc.run\_season
+===================
+
+.. currentmodule:: planmpc
+
+.. autofunction:: run_season

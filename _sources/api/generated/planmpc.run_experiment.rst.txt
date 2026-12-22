@@ -1,0 +1,6 @@
+﻿planmpc.run\_experiment
+=======================
+
+.. currentmodule:: planmpc
+
+.. autofunction:: run_experiment

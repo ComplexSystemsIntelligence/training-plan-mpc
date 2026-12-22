@@ -1,0 +1,6 @@
+﻿planmpc.summarize
+=================
+
+.. currentmodule:: planmpc
+
+.. autofunction:: summarize

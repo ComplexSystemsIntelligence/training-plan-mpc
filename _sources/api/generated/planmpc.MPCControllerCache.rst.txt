@@ -1,0 +1,23 @@
+﻿planmpc.MPCControllerCache
+==========================
+
+.. currentmodule:: planmpc
+
+.. autoclass:: MPCControllerCache
+
+   
+   .. automethod:: __init__
+
+   
+   .. rubric:: Methods
+
+   .. autosummary::
+   
+      ~MPCControllerCache.__init__
+      ~MPCControllerCache.get
+   
+   
+
+   
+   
+   

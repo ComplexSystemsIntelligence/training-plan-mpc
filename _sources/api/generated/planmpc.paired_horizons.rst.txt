@@ -1,0 +1,6 @@
+﻿planmpc.paired\_horizons
+========================
+
+.. currentmodule:: planmpc
+
+.. autofunction:: paired_horizons

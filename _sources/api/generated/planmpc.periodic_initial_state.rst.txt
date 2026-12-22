@@ -1,0 +1,6 @@
+﻿planmpc.periodic\_initial\_state
+================================
+
+.. currentmodule:: planmpc
+
+.. autofunction:: periodic_initial_state

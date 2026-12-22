@@ -1,0 +1,6 @@
+﻿planmpc.build\_model
+====================
+
+.. currentmodule:: planmpc
+
+.. autofunction:: build_model

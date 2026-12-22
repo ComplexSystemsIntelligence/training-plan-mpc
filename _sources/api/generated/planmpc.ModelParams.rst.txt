@@ -1,0 +1,31 @@
+﻿planmpc.ModelParams
+===================
+
+.. currentmodule:: planmpc
+
+.. autoclass:: ModelParams
+
+   
+   .. automethod:: __init__
+
+   
+   .. rubric:: Methods
+
+   .. autosummary::
+   
+      ~ModelParams.__init__
+   
+   
+
+   
+   
+   .. rubric:: Attributes
+
+   .. autosummary::
+   
+      ~ModelParams.k_a
+      ~ModelParams.k_f
+      ~ModelParams.tau_a
+      ~ModelParams.tau_f
+   
+   

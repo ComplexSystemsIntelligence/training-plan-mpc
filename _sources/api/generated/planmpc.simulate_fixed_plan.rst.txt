@@ -1,0 +1,6 @@
+﻿planmpc.simulate\_fixed\_plan
+=============================
+
+.. currentmodule:: planmpc
+
+.. autofunction:: simulate_fixed_plan

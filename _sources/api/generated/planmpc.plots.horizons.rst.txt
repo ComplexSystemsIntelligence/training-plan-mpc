@@ -1,0 +1,6 @@
+﻿planmpc.plots.horizons
+======================
+
+.. currentmodule:: planmpc.plots
+
+.. autofunction:: horizons

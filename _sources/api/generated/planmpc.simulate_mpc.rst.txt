@@ -1,0 +1,6 @@
+﻿planmpc.simulate\_mpc
+=====================
+
+.. currentmodule:: planmpc
+
+.. autofunction:: simulate_mpc

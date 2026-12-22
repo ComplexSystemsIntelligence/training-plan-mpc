@@ -1,0 +1,6 @@
+﻿planmpc.paired\_effects
+=======================
+
+.. currentmodule:: planmpc
+
+.. autofunction:: paired_effects

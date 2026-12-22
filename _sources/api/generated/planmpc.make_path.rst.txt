@@ -1,0 +1,6 @@
+﻿planmpc.make\_path
+==================
+
+.. currentmodule:: planmpc
+
+.. autofunction:: make_path

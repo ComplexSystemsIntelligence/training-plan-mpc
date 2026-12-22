@@ -1,0 +1,45 @@
+﻿planmpc.ExperimentConfig
+========================
+
+.. currentmodule:: planmpc
+
+.. autoclass:: ExperimentConfig
+
+   
+   .. automethod:: __init__
+
+   
+   .. rubric:: Methods
+
+   .. autosummary::
+   
+      ~ExperimentConfig.__init__
+   
+   
+
+   
+   
+   .. rubric:: Attributes
+
+   .. autosummary::
+   
+      ~ExperimentConfig.T
+      ~ExperimentConfig.control_horizon
+      ~ExperimentConfig.dt
+      ~ExperimentConfig.fatigue_cap
+      ~ExperimentConfig.prediction_horizon
+      ~ExperimentConfig.scale_f
+      ~ExperimentConfig.scale_u
+      ~ExperimentConfig.scale_weekly
+      ~ExperimentConfig.scale_y
+      ~ExperimentConfig.target_end
+      ~ExperimentConfig.target_start
+      ~ExperimentConfig.u_max
+      ~ExperimentConfig.w_du
+      ~ExperimentConfig.w_slack
+      ~ExperimentConfig.w_u
+      ~ExperimentConfig.w_weekly_slack
+      ~ExperimentConfig.w_y
+      ~ExperimentConfig.weekly_cap
+   
+   

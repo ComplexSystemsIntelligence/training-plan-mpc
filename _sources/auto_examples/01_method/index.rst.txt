@@ -1,0 +1,102 @@
+
+
+.. _sphx_glr_auto_examples_01_method:
+
+The method step by step
+-----------------------
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="A single session first lowers readiness, because fatigue dominates, and its benefit peaks about a week later.">
+
+.. only:: html
+
+  .. image:: /auto_examples/01_method/images/thumb/sphx_glr_plot_01_model_thumb.png
+    :alt:
+
+  :doc:`/auto_examples/01_method/plot_01_model`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Fitness, fatigue and readiness</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="The coach&#x27;s calendar is passed through the model. The resulting readiness trajectory is what the controller follows.">
+
+.. only:: html
+
+  .. image:: /auto_examples/01_method/images/thumb/sphx_glr_plot_02_plan_and_target_thumb.png
+    :alt:
+
+  :doc:`/auto_examples/01_method/plot_02_plan_and_target`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">The plan and its target trajectory</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="After a missed session the athlete is below the target. The controller plans the coming loads, but only the first one is prescribed.">
+
+.. only:: html
+
+  .. image:: /auto_examples/01_method/images/thumb/sphx_glr_plot_03_one_decision_thumb.png
+    :alt:
+
+  :doc:`/auto_examples/01_method/plot_03_one_decision`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">One daily decision</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Both strategies face the same missed sessions, execution errors and athlete.">
+
+.. only:: html
+
+  .. image:: /auto_examples/01_method/images/thumb/sphx_glr_plot_04_season_thumb.png
+    :alt:
+
+  :doc:`/auto_examples/01_method/plot_04_season`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">A season with and without feedback</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /auto_examples/01_method/plot_01_model
+   /auto_examples/01_method/plot_02_plan_and_target
+   /auto_examples/01_method/plot_03_one_decision
+   /auto_examples/01_method/plot_04_season
+

@@ -1,0 +1,6 @@
+﻿planmpc.plots.preferences
+=========================
+
+.. currentmodule:: planmpc.plots
+
+.. autofunction:: preferences

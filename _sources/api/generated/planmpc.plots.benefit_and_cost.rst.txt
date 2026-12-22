@@ -1,0 +1,6 @@
+﻿planmpc.plots.benefit\_and\_cost
+================================
+
+.. currentmodule:: planmpc.plots
+
+.. autofunction:: benefit_and_cost

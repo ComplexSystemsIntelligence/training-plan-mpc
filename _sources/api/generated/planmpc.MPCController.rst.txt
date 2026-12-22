@@ -1,0 +1,23 @@
+﻿planmpc.MPCController
+=====================
+
+.. currentmodule:: planmpc
+
+.. autoclass:: MPCController
+
+   
+   .. automethod:: __init__
+
+   
+   .. rubric:: Methods
+
+   .. autosummary::
+   
+      ~MPCController.__init__
+      ~MPCController.solve
+   
+   
+
+   
+   
+   

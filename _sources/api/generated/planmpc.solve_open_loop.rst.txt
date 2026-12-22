@@ -1,0 +1,6 @@
+﻿planmpc.solve\_open\_loop
+=========================
+
+.. currentmodule:: planmpc
+
+.. autofunction:: solve_open_loop

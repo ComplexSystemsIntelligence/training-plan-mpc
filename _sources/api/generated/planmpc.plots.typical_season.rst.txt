@@ -1,0 +1,6 @@
+﻿planmpc.plots.typical\_season
+=============================
+
+.. currentmodule:: planmpc.plots
+
+.. autofunction:: typical_season
