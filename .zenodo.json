@@ -1,0 +1,9 @@
+{
+  "title": "planmpc: Executing periodized training plans under uncertainty. Method, code, data and results",
+  "upload_type": "software",
+  "description": "<p>Python package, simulation data and results for the manuscript <em>Executing periodized training plans under uncertainty: constrained receding-horizon control of a fitness-fatigue model</em> (J. Abonyi). A coach-defined periodized plan is converted into a target trajectory of a fitness-fatigue model, and model predictive control adjusts the next day's load to follow it. The archive contains the package with tests, all season-level simulation outputs, the reproduction notebook, the figures and the documentation.</p>",
+  "notes": "Code: MIT License. Data: CC BY 4.0. Supported by the National Research, Development and Innovation Office (NKFIH) of Hungary, grant ADVANCED_26 – 157695.",
+  "creators": [{"name": "Abonyi, János", "affiliation": "HUN-REN–PE Complex Systems Monitoring Research Group, University of Pannonia, Veszprém, Hungary", "orcid": "0000-0001-8593-1493"}],
+  "language": "eng", "license": "mit", "access_right": "open",
+  "keywords": ["model predictive control", "periodization", "training load", "fitness-fatigue model", "tapering", "decision support"]
+}

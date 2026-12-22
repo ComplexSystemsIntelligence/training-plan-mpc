@@ -1,0 +1,34 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "planmpc"
+version = "1.0.0"
+description = "Executing periodized training plans under uncertainty: model predictive control of a fitness-fatigue model, with the simulations of the accompanying article."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [{ name = "János Abonyi" }]
+keywords = ["model predictive control", "periodization", "training load", "fitness-fatigue model", "tapering",
+            "athlete monitoring", "decision support"]
+classifiers = [
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering",
+  "Operating System :: OS Independent",
+]
+dependencies = ["numpy>=1.26", "pandas>=2.0", "cvxpy>=1.5", "osqp>=0.6.3", "clarabel>=0.7", "matplotlib>=3.7"]
+
+[project.optional-dependencies]
+docs = ["sphinx>=7", "pydata-sphinx-theme", "sphinx-gallery>=0.15", "numpydoc", "sphinx-copybutton", "sphinx-design"]
+test = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://github.com/ComplexSystemsIntelligence/training-plan-mpc"
+Documentation = "https://complexsystemsintelligence.github.io/training-plan-mpc"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/planmpc"]
